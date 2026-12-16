@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Plan Your Event | OASIS</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="site-header">
+
+        <a href="index.html" class="logo">OASIS<span>.</span></a>
+
+        <button class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="navigation" id="navigation">
+
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="services.html" class="nav-link">Services</a>
+            <a href="gallery.html" class="nav-link">Gallery</a>
+            <a href="budget.html" class="nav-link">Budget</a>
+            <a href="about.html" class="nav-link">About Us</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <a href="login-a.html" class="nav-link">Login</a>
+            <a href="booking.html" class="nav-button active">
+                Plan Your Event
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- BOOKING INTRODUCTION -->
+
+        <section class="booking-intro">
+
+            <p class="eyebrow">LET'S GET STARTED · INDORE</p>
+
+            <h1>
+                Let's Plan Something
+                <span>Memorable.</span>
+            </h1>
+
+            <p>
+                Tell us a little about your upcoming event.
+                Share your ideas, preferences and requirements.
+                Every great celebration starts with a conversation.
+            </p>
+
+        </section>
+
+
+        <!-- BOOKING CONTENT -->
+
+        <section class="booking-layout">
+
+
+            <!-- BOOKING FORM -->
+
+            <div class="booking-form-panel">
+
+                <div class="booking-form-heading">
+
+                    <p class="event-number">YOUR EVENT / 01</p>
+
+                    <h2>Tell Us About Your Event</h2>
+
+                    <p>
+                        Fill in the details below to prepare
+                        your event enquiry.
+                    </p>
+
+                    <p id="prefill-note"
+                       class="prefill-note"
+                       hidden>
+                    </p>
+
+                </div>
+
+
+                <form id="booking-form">
+
+                    <!-- PERSONAL DETAILS -->
+
+                    <div class="form-section">
+
+                        <h3>01. Your Details</h3>
+
+                        <div class="form-grid">
+
+                            <div class="form-field full-width">
+
+                                <label for="full-name">
+                                    Full Name *
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="full-name"
+                                    name="fullName"
+                                    placeholder="Enter your full name"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-field">
+
+                                <label for="email">
+                                    Email Address *
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="example@email.com"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-field">
+
+                                <label for="phone">
+                                    Phone Number *
+                                </label>
+
+                                <input
+                                 type="tel"
+                                id="phone"
+                                name="phone"
+                                placeholder="Enter your phone number"
+                                inputmode="tel"
+                                minlength="10"
+                                maxlength="14"
+                                pattern="(\+91[ -]?)?[6-9][0-9]{9}"
+                                title="Enter a valid 10-digit Indian mobile number, optionally with +91."
+                                required
+                            >
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- EVENT DETAILS -->
+
+                    <div class="form-section">
+
+                        <h3>02. Event Details</h3>
+
+                        <div class="form-grid">
+
+                            <div class="form-field">
+
+                                <label for="event-type">
+                                    Type of Event *
+                                </label>
+
+                                <select
+                                    id="event-type"
+                                    name="eventType"
+                                    required
+                                >
+
+                                    <option value="">
+                                        Select event type
+                                    </option>
+
+                                    <option value="birthday">
+                                        Birthday
+                                    </option>
+
+                                    <option value="corporate">
+                                        Corporate Event
+                                    </option>
+
+                                    <option value="college">
+                                        College Event
+                                    </option>
+
+                                    <option value="wedding">
+                                        Wedding
+                                    </option>
+
+                                    <option value="anniversary">
+                                        Anniversary
+                                    </option>
+
+                                    <option value="private">
+                                        Private Celebration
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-field">
+
+                                <label for="event-date">
+                                    Preferred Event Date *
+                                </label>
+
+                                <input
+                                    type="date"
+                                    id="event-date"
+                                    name="eventDate"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-field">
+
+                                <label for="guest-count">
+                                    Expected Number of Guests *
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="guest-count"
+                                    name="guestCount"
+                                    min="1"
+                                    max="10000"
+                                    placeholder="e.g. 100"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-field">
+
+                                <label for="event-location">
+                                    Event Location
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="event-location"
+                                    name="eventLocation"
+                                    placeholder="e.g. Indore"
+                                    value="Indore"
+                                >
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- BUDGET DETAILS -->
+
+                    <div class="form-section">
+
+                        <h3>03. Budget Preferences</h3>
+
+                        <div class="form-field full-width">
+
+                            <label for="event-budget">
+                                Your Preferred Budget *
+                            </label>
+
+                            <select
+                                id="event-budget"
+                                name="eventBudget"
+                                required
+                            >
+
+                                <option value="">
+                                    Select a budget range
+                                </option>
+
+                                <option value="Under ₹25,000">
+                                    Under ₹25,000
+                                </option>
+
+                                <option value="₹25,000 - ₹50,000">
+                                    ₹25,000 - ₹50,000
+                                </option>
+
+                                <option value="₹50,000 - ₹1,00,000">
+                                    ₹50,000 - ₹1,00,000
+                                </option>
+
+                                <option value="₹1,00,000 - ₹2,50,000">
+                                    ₹1,00,000 - ₹2,50,000
+                                </option>
+
+                                <option value="Above ₹2,50,000">
+                                    Above ₹2,50,000
+                                </option>
+
+                                <option value="Not decided">
+                                    Not decided yet
+                                </option>
+
+                            </select>
+
+                            <small>
+                                These are indicative budget ranges,
+                                not final quotations.
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SERVICES REQUIRED -->
+
+                    <div class="form-section">
+
+                        <h3>04. What Do You Need Help With?</h3>
+
+                        <p class="form-description">
+                            Select the services you're interested in.
+                            You can choose more than one.
+                        </p>
+
+                        <div class="service-checkbox-grid">
+
+                            <label class="checkbox-option">
+                                <input type="checkbox"
+                                       name="services"
+                                       value="venue">
+                                <span>Venue & Location</span>
+                            </label>
+
+
+                            <label class="checkbox-option">
+                                <input type="checkbox"
+                                       name="services"
+                                       value="decoration">
+                                <span>Decoration & Themes</span>
+                            </label>
+
+
+                            <label class="checkbox-option">
+                                <input type="checkbox"
+                                       name="services"
+                                       value="catering">
+                                <span>Food & Catering</span>
+                            </label>
+
+
+                            <label class="checkbox-option">
+                                <input type="checkbox"
+                                       name="services"
+                                       value="photography">
+                                <span>Photography & Videography</span>
+                            </label>
+
+
+                            <label class="checkbox-option">
+                                <input type="checkbox"
+                                       name="services"
+                                       value="entertainment">
+                                <span>Entertainment</span>
+                            </label>
+
+
+                            <label class="checkbox-option">
+                                <input type="checkbox"
+                                       name="services"
+                                       value="coordination">
+                                <span>Event Coordination</span>
+                            </label>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ADDITIONAL REQUIREMENTS -->
+
+                    <div class="form-section">
+
+                        <h3>05. Additional Information</h3>
+
+                        <div class="form-field full-width">
+
+                            <label for="additional-details">
+                                Tell Us More About Your Event
+                            </label>
+
+                            <textarea
+                                id="additional-details"
+                                name="additionalDetails"
+                                rows="5"
+                                placeholder="Share your ideas, themes, special requirements or anything else we should know..."
+                            ></textarea>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SUBMIT BUTTON -->
+
+                    <button type="submit"
+                            class="button button-primary booking-submit">
+
+                        Prepare My Enquiry ↗
+
+                    </button>
+
+                    <p class="form-disclaimer">
+                        This is a demonstration website.
+                        Your information will not be sent to a server
+                        or stored in a database.
+                    </p>
+
+                </form>
+
+
+                <!-- ENQUIRY CONFIRMATION -->
+
+                <div class="booking-confirmation"
+                     id="booking-confirmation"
+                     hidden>
+
+                    <p class="eyebrow">ENQUIRY PREPARED</p>
+
+                    <h2>Thank You!</h2>
+
+                    <p id="confirmation-message"></p>
+
+                    <div class="enquiry-summary">
+
+                        <h3>Your Event Summary</h3>
+
+                        <p id="summary-event"></p>
+                        <p id="summary-date"></p>
+                        <p id="summary-guests"></p>
+                        <p id="summary-budget"></p>
+                        <p id="summary-services"></p>
+
+                    </div>
+
+                    <p class="confirmation-note">
+                        This is a local demonstration preview.
+                        No booking request has actually been submitted.
+                    </p>
+
+                    <button type="button"
+                            id="edit-enquiry"
+                            class="button button-primary">
+
+                        Edit My Details
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT SIDEBAR -->
+
+            <aside class="booking-sidebar">
+
+                <div class="sidebar-block">
+
+                    <p class="event-number">A LITTLE ABOUT THE PROCESS</p>
+
+                    <h2>From Idea to Event.</h2>
+
+                    <p>
+                        Planning an event doesn't need to feel
+                        complicated. Start with your ideas and
+                        preferences.
+                    </p>
+
+                </div>
+
+
+                <div class="sidebar-process">
+
+                    <div class="sidebar-step">
+
+                        <span>01</span>
+
+                        <div>
+                            <h3>Share Your Ideas</h3>
+
+                            <p>
+                                Tell us about your event and
+                                what you have in mind.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="sidebar-step">
+
+                        <span>02</span>
+
+                        <div>
+                            <h3>Explore Possibilities</h3>
+
+                            <p>
+                                Consider suitable services,
+                                arrangements and budget options.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="sidebar-step">
+
+                        <span>03</span>
+
+                        <div>
+                            <h3>Shape the Experience</h3>
+
+                            <p>
+                                Bring the details together
+                                into a thoughtful event plan.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="sidebar-note">
+
+                    <p class="eyebrow">OASIS / INDORE</p>
+
+                    <h3>Every detail matters.</h3>
+
+                    <p>
+                        Good planning is not just about the
+                        big moments. It's about making all
+                        the little things come together.
+                    </p>
+
+                </div>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <p>
+            © <span id="current-year"></span> OASIS.
+            Make Every Moment Count.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Budget Estimator | OASIS</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="site-header">
+
+        <a href="index.html" class="logo">OASIS<span>.</span></a>
+
+        <button class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="navigation" id="navigation">
+
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="services.html" class="nav-link">Services</a>
+            <a href="gallery.html" class="nav-link">Gallery</a>
+            <a href="budget.html" class="nav-link active">Budget</a>
+            <a href="about.html" class="nav-link">About Us</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <a href="login-a.html" class="nav-link">Login</a>
+            <a href="booking.html" class="nav-button">
+                Plan Your Event
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- BUDGET HERO -->
+
+        <section class="budget-hero">
+
+            <p class="eyebrow">PLAN SMARTER · CELEBRATE BETTER</p>
+
+            <h1>
+                Great Events.
+                <span>Thoughtful Budgets.</span>
+            </h1>
+
+            <p>
+                Every event starts with an idea.
+                Use our budget estimator to explore possible
+                arrangements and get an indicative cost range.
+            </p>
+
+            <a href="#estimator"
+               class="button button-primary">
+                Calculate My Budget ↓
+            </a>
+
+        </section>
+
+
+        <!-- BUDGET ESTIMATOR -->
+
+        <section class="budget-estimator-section" id="estimator">
+
+            <div class="budget-layout">
+
+
+                <!-- ESTIMATOR FORM -->
+
+                <div class="budget-form-panel">
+
+                    <p class="event-number">OASIS / BUDGET PLANNER</p>
+
+                    <h2>Build Your Event Estimate</h2>
+
+                    <p class="budget-form-description">
+                        Select your preferences to see how different
+                        arrangements may affect your estimated budget.
+                    </p>
+
+
+                    <form id="budget-form">
+
+                        <!-- EVENT TYPE -->
+
+                        <div class="budget-form-group">
+
+                            <label for="budget-event">
+                                01. What Are You Planning?
+                            </label>
+
+                            <select id="budget-event" required>
+
+                                <option value="">
+                                    Select your event
+                                </option>
+
+                                <option value="birthday">Birthday</option>
+
+                                <option value="corporate">
+                                    Corporate Event
+                                </option>
+
+                                <option value="college">
+                                    College Event
+                                </option>
+
+                                <option value="wedding">Wedding</option>
+
+                                <option value="anniversary">
+                                    Anniversary
+                                </option>
+
+                                <option value="private">
+                                    Private Celebration
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- GUEST COUNT -->
+
+                        <div class="budget-form-group">
+
+                            <label for="budget-guests">
+                                02. Expected Number of Guests
+                            </label>
+
+                            <input
+                                type="number"
+                                id="budget-guests"
+                                min="1"
+                                max="10000"
+                                value="100"
+                                required
+                            >
+
+                            <small>
+                                Enter an approximate number of guests.
+                            </small>
+
+                        </div>
+
+
+                        <!-- VENUE -->
+
+                        <div class="budget-form-group">
+
+                            <label for="budget-venue">
+                                03. Venue Preference
+                            </label>
+
+                            <select id="budget-venue" required>
+
+                                <option value="none">
+                                    Venue already arranged
+                                </option>
+
+                                <option value="basic">
+                                    Basic Venue
+                                </option>
+
+                                <option value="standard" selected>
+                                    Standard Venue
+                                </option>
+
+                                <option value="premium">
+                                    Premium Venue
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- DECORATION -->
+
+                        <div class="budget-form-group">
+
+                            <label for="budget-decoration">
+                                04. Decoration Preference
+                            </label>
+
+                            <select id="budget-decoration" required>
+
+                                <option value="basic">
+                                    Basic Decoration
+                                </option>
+
+                                <option value="signature" selected>
+                                    Signature Decoration
+                                </option>
+
+                                <option value="premium">
+                                    Premium Decoration
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- CATERING -->
+
+                        <div class="budget-form-group">
+
+                            <label for="budget-catering">
+                                05. Catering Preference
+                            </label>
+
+                            <select id="budget-catering" required>
+
+                                <option value="none">
+                                    No Catering Required
+                                </option>
+
+                                <option value="basic">
+                                    Basic Catering
+                                </option>
+
+                                <option value="standard" selected>
+                                    Standard Catering
+                                </option>
+
+                                <option value="premium">
+                                    Premium Catering
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- PHOTOGRAPHY -->
+
+                        <div class="budget-form-group">
+
+                            <label for="budget-photography">
+                                06. Photography & Videography
+                            </label>
+
+                            <select id="budget-photography" required>
+
+                                <option value="none">
+                                    Not Required
+                                </option>
+
+                                <option value="basic">
+                                    Basic Photography
+                                </option>
+
+                                <option value="full" selected>
+                                    Photography & Videography
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- ENTERTAINMENT -->
+
+                        <div class="budget-form-group">
+
+                            <label for="budget-entertainment">
+                                07. Entertainment
+                            </label>
+
+                            <select id="budget-entertainment" required>
+
+                                <option value="none">
+                                    Not Required
+                                </option>
+
+                                <option value="dj" selected>
+                                    DJ & Music
+                                </option>
+
+                                <option value="live">
+                                    Live Performance
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <button type="submit"
+                                class="button button-primary budget-submit">
+
+                            Calculate Estimated Budget ↗
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+                <!-- ESTIMATE RESULT -->
+
+                <aside class="budget-result-panel">
+
+                    <div class="budget-result-heading">
+
+                        <p class="eyebrow">YOUR ESTIMATE</p>
+
+                        <h2>Plan With Clarity.</h2>
+
+                        <p>
+                            Your estimated event cost will appear here
+                            after you complete the calculator.
+                        </p>
+
+                    </div>
+
+
+                    <div class="budget-placeholder"
+                         id="budget-placeholder">
+
+                        <div class="budget-placeholder-icon">₹</div>
+
+                        <h3>Your Estimate Awaits</h3>
+
+                        <p>
+                            Choose your event preferences and calculate
+                            an indicative budget.
+                        </p>
+
+                    </div>
+
+
+                    <div class="budget-result"
+                         id="budget-result"
+                         hidden>
+
+                        <p class="budget-result-label">
+                            ESTIMATED BUDGET RANGE
+                        </p>
+
+                        <h2 id="budget-total">₹0 - ₹0</h2>
+
+                        <p class="budget-result-note">
+                            Indicative estimate only.
+                        </p>
+
+
+                        <div class="budget-breakdown">
+
+                            <h3>Cost Breakdown</h3>
+
+                            <div id="budget-breakdown-list"></div>
+
+                        </div>
+
+
+                        <a href="booking.html"
+                           id="budget-booking-link"
+                           class="button button-primary budget-booking-button">
+
+                            Continue to Booking ↗
+
+                        </a>
+
+                        <button type="button"
+                                id="budget-reset"
+                                class="budget-reset-button">
+
+                            Reset Calculator
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="budget-disclaimer">
+
+                        <p>
+                            <strong>Important:</strong>
+                            All figures are illustrative project estimates.
+                            Actual costs may vary based on event requirements,
+                            vendors, availability and other factors.
+                        </p>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+
+        <!-- BUDGET GUIDANCE -->
+
+        <section class="budget-guidance">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">SMART PLANNING</p>
+
+                <h2>Where Does Your <span>Budget Go?</span></h2>
+
+                <p>
+                    A well-planned event balances its essentials
+                    with the experiences that matter most.
+                </p>
+
+            </div>
+
+
+            <div class="budget-guidance-grid">
+
+                <article>
+
+                    <span>01</span>
+
+                    <h3>Venue & Space</h3>
+
+                    <p>
+                        The location, available facilities and
+                        capacity required for your guests.
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <span>02</span>
+
+                    <h3>Visual Experience</h3>
+
+                    <p>
+                        Decoration, lighting, themes and
+                        the overall atmosphere.
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <span>03</span>
+
+                    <h3>Guest Experience</h3>
+
+                    <p>
+                        Catering, photography, entertainment
+                        and hospitality arrangements.
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <span>04</span>
+
+                    <h3>Coordination</h3>
+
+                    <p>
+                        Planning and managing the different
+                        elements of an event.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- BUDGET CTA -->
+
+        <section class="budget-cta">
+
+            <p class="eyebrow">HAVE SOMETHING SPECIAL IN MIND?</p>
+
+            <h2>Let's Plan It <span>Together.</span></h2>
+
+            <p>
+                Every celebration is different.
+                Tell us what you are planning.
+            </p>
+
+            <a href="booking.html"
+               class="button button-light">
+                Discuss Your Event ↗
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <p>
+            © <span id="current-year"></span> OASIS.
+            Make Every Moment Count.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Event Gallery | OASIS</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="site-header">
+
+        <a href="index.html" class="logo">OASIS<span>.</span></a>
+
+        <button class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="navigation" id="navigation">
+
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="services.html" class="nav-link">Services</a>
+            <a href="gallery.html" class="nav-link active">Gallery</a>
+            <a href="budget.html" class="nav-link">Budget</a>
+            <a href="about.html" class="nav-link">About Us</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <a href="login-a.html" class="nav-link">Login</a>
+            <a href="booking.html" class="nav-button">
+                Plan Your Event
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- GALLERY HERO -->
+
+        <section class="gallery-hero">
+
+            <div class="gallery-hero-content">
+
+                <p class="eyebrow">THE OASIS COLLECTION · INDORE</p>
+
+                <h1>
+                    Moments Worth
+                    <span>Remembering.</span>
+                </h1>
+
+                <p>
+                    Every event tells a different story.
+                    Explore a collection of celebration ideas,
+                    creative setups and unforgettable experiences.
+                </p>
+
+                <a href="#event-gallery"
+                   class="button button-primary">
+                    Explore Gallery ↓
+                </a>
+
+            </div>
+
+            <div class="gallery-hero-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1200"
+                    alt="Atmospheric event celebration"
+                >
+
+            </div>
+
+        </section>
+
+
+        <!-- GALLERY INTRODUCTION -->
+
+        <section class="gallery-introduction" id="event-gallery">
+
+            <p class="eyebrow">EXPLORE BY OCCASION</p>
+
+            <h2>A Collection of <span>Possibilities.</span></h2>
+
+            <p>
+                Find inspiration for your next celebration.
+                Choose an event category to explore its collection.
+            </p>
+
+        </section>
+
+
+        <!-- GALLERY FILTERS -->
+
+        <section class="gallery-controls">
+
+            <div class="gallery-filters"
+                 role="group"
+                 aria-label="Filter gallery by event category">
+
+                <button class="gallery-filter active"
+                        type="button"
+                        data-filter="all"
+                        aria-pressed="true">
+                    All Events
+                </button>
+
+                <button class="gallery-filter"
+                        type="button"
+                        data-filter="birthdays"
+                        aria-pressed="false">
+                    Birthdays
+                </button>
+
+                <button class="gallery-filter"
+                        type="button"
+                        data-filter="corporate"
+                        aria-pressed="false">
+                    Corporate
+                </button>
+
+                <button class="gallery-filter"
+                        type="button"
+                        data-filter="college"
+                        aria-pressed="false">
+                    College
+                </button>
+
+                <button class="gallery-filter"
+                        type="button"
+                        data-filter="weddings"
+                        aria-pressed="false">
+                    Weddings
+                </button>
+
+                <button class="gallery-filter"
+                        type="button"
+                        data-filter="anniversaries"
+                        aria-pressed="false">
+                    Anniversaries
+                </button>
+
+                <button class="gallery-filter"
+                        type="button"
+                        data-filter="private"
+                        aria-pressed="false">
+                    Private Events
+                </button>
+
+            </div>
+
+            <p class="gallery-count" id="gallery-count" aria-live="polite">
+                Showing 18 photographs
+            </p>
+
+        </section>
+
+
+        <!-- GALLERY GRID -->
+
+        <section class="gallery-grid-section">
+
+            <div class="gallery-grid" id="gallery-grid">
+
+                <!-- BIRTHDAYS -->
+
+                <article class="gallery-item" data-category="birthdays">
+
+                    <button type="button"
+                            class="gallery-thumb"
+                            data-image="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=1600"
+                            data-alt="Colourful birthday celebration">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=900"
+                            alt="Colourful birthday celebration"
+                            loading="lazy"
+                        >
+
+                    </button>
+
+                    <div class="gallery-caption">
+
+                        <p class="event-number">BIRTHDAYS</p>
+
+                        <h3>Colourful Celebrations</h3>
+
+                    </div>
+
+                </article>
+
+
+                <article class="gallery-item" data-category="birthdays">
+
+                    <button type="button"
+                            class="gallery-thumb"
+                            data-image="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=1600"
+                            data-alt="Elegant birthday arrangement">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=900"
+                            alt="Elegant birthday arrangement"
+                            loading="lazy"
+                        >
+
+                    </button>
+
+                    <div class="gallery-caption">
+
+                        <p class="event-number">BIRTHDAYS</p>
+
+                        <h3>Elegant Setups</h3>
+
+                    </div>
+
+                </article>
+
+
+                <article class="gallery-item" data-category="birthdays">
+
+                    <button type="button"
+                            class="gallery-thumb"
+                            data-image="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=1600"
+                            data-alt="Birthday party decoration">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=900"
+                            alt="Birthday party decoration"
+                            loading="lazy"
+                        >
+
+                    </button>
+
+                    <div class="gallery-caption">
+
+                        <p class="event-number">BIRTHDAYS</p>
+
+                        <h3>Party Details</h3>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CORPORATE -->
+
+                <article class="gallery-item" data-category="corporate">
+
+                    <button type="button"
+                            class="gallery-thumb"
+                            data-image="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1600"
+                            data-alt="Modern professional event space">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=900"
+                            alt="Modern professional event space"
+                            loading="lazy"
+                        >
+
+                    </button>
+
+                    <div class="gallery-caption">
+
+                        <p class="event-number">CORPORATE</p>
+
+                        <h3>Professional Spaces</h3>
+
+                    </div>
+
+                </article>
+
+
+                <article class="gallery-item" data-category="corporate">
+
+                    <button type="button"
+                            class="gallery-thumb"
+                            data-image="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=1600"
+                            data-alt="Formal corporate gathering">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=900"
+                            alt="Formal corporate gathering"
+                            loading="lazy"
+                        >
+
+                    </button>
+
+                    <div class="gallery-caption">
+
+                        <p class="event-number">CORPORATE</p>
+
+                        <h3>Business Gatherings</h3>
+
+                    </div>
+
+                </article>
+
+
+                <article class="gallery-item" data-category="corporate">
+
+                    <button type="button"
+                            class="gallery-thumb"
+                            data-image="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=1600"
+                            data-alt="Business conference setup">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=900"
+                            alt="Business conference setup"
+                            loading="lazy"
+                        >
+
+                    </button>
+
+                    <div class="gallery-caption">
+
+                        <p class="event-number">CORPORATE</p>
+
+                        <h3>Conferences & Meetings</h3>
+
+                    </div>
+
+                </article>
+
+
+                <!-- COLLEGE -->
+
+                <article class="gallery-item" data-category="college">
+
+                    <button type="button"
+                            class="gallery-thumb"
+                            data-image="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1600"
+                            data-alt="Live music performance">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=900"
+                            alt="Live music performance"
+                            loading="lazy"
+                        >
+
+                    </button>
+
+                    <div class="gallery-caption">
+
+                        <p class="event-number">COLLEGE</p>
+
+                        <h3>Live Music & Performances</h3>
+
+                    </div>
+
+                </article>
+
+
+                <article class="gallery-item" data-category="college">
+
+                    <button type="button"
+                            class="gallery-thumb"
+                            data-image="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=1600"
+                            data-alt="Large live college festival">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=900"
+                            alt="Large live college festival"
+                            loading="lazy"
+                        >
+
+                    </button>
+
+                    <div class="gallery-caption">
+
+                        <p class="event-number">COLLEGE</p>
+
+                        <h3>Campus Festivals</h3>
+
+                    </div>
+
+                </article>
+
+
+                <article class="gallery-item" data-category="college">
+
+                    <button type="button"
+                            class="gallery-thumb"
+                            data-image="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=1600"
+                            data-alt="Group college celebration">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=900"
+                            alt="Group college celebration"
+                            loading="lazy"
+                        >
+
+                    </button>
+
+                    <div class="gallery-caption">
+
+                        <p class="event-number">COLLEGE</p>
+
+                        <h3>Student Celebrations</h3>
+
+                    </div>
+
+                </article>
+
+
+                <!-- WEDDINGS -->
+
+                <article class="gallery-item" data-category="weddings">
+
+                    <button type="button"
+                            class="gallery-thumb"
+                            data-image="https://images.unsplash.com/photo-1519741497674-611481863552?w=1600"
+                            data-alt="Wedding celebration setup">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1519741497674-611481863552?w=900"
+                            alt="Wedding celebration setup"
+                            loading="lazy"
+                        >
+
+                    </button>
+
+                    <div class="gallery-caption">
+
+                        <p class="event-number">WEDDINGS</p>
+
+                        <h3>Wedding Celebrations</h3>
+
+                    </div>
+
+                </article>
+
+
+                <article class="gallery-item" data-category="weddings">
+
+                    <button type="button"
+                            class="gallery-thumb"
+                            data-image="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1600"
+                            data-alt="Beautiful wedding venue">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=900"
+                            alt="Beautiful wedding venue"
+                            loading="lazy"
+                        >
+
+                    </button>
+
+                    <div class="gallery-caption">
+
+                        <p class="event-number">WEDDINGS</p>
+
+                        <h3>Wedding Venues</h3>
+
+                    </div>
+
+                </article>
+
+
+                <article class="gallery-item" data-category="weddings">
+
+                    <button type="button"
+                            class="gallery-thumb"
+                            data-image="https://images.unsplash.com/photo-1519225421980-888cb2059e14?w=1600"
+                            data-alt="Wedding table arrangement">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1519225421980-888cb2059e14?w=900"
+                            alt="Wedding table arrangement"
+                            loading="lazy"
+                        >
+
+                    </button>
+
+                    <div class="gallery-caption">
+
+                        <p class="event-number">WEDDINGS</p>
+
+                        <h3>Reception Details</h3>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ANNIVERSARIES -->
+
+                <article class="gallery-item" data-category="anniversaries">
+
+                    <button type="button"
+                            class="gallery-thumb"
+                            data-image="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=1600"
+                            data-alt="Anniversary celebration arrangement">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=900"
+                            alt="Anniversary celebration arrangement"
+                            loading="lazy"
+                        >
+
+                    </button>
+
+                    <div class="gallery-caption">
+
+                        <p class="event-number">ANNIVERSARIES</p>
+
+                        <h3>Special Celebrations</h3>
+
+                    </div>
+
+                </article>
+
+
+                <article class="gallery-item" data-category="anniversaries">
+
+                    <button type="button"
+                            class="gallery-thumb"
+                            data-image="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=1600"
+                            data-alt="Elegant anniversary dining arrangement">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=900"
+                            alt="Elegant anniversary dining arrangement"
+                            loading="lazy"
+                        >
+
+                    </button>
+
+                    <div class="gallery-caption">
+
+                        <p class="event-number">ANNIVERSARIES</p>
+
+                        <h3>Intimate Dining</h3>
+
+                    </div>
+
+                </article>
+
+
+                <article class="gallery-item" data-category="anniversaries">
+
+                    <button type="button"
+                            class="gallery-thumb"
+                            data-image="https://images.unsplash.com/photo-1530023367847-a683933f4172?w=1600"
+                            data-alt="Special occasion decorations">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1530023367847-a683933f4172?w=900"
+                            alt="Special occasion decorations"
+                            loading="lazy"
+                        >
+
+                    </button>
+
+                    <div class="gallery-caption">
+
+                        <p class="event-number">ANNIVERSARIES</p>
+
+                        <h3>Thoughtful Details</h3>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRIVATE EVENTS -->
+
+                <article class="gallery-item" data-category="private">
+
+                    <button type="button"
+                            class="gallery-thumb"
+                            data-image="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600"
+                            data-alt="Private gathering space">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900"
+                            alt="Private gathering space"
+                            loading="lazy"
+                        >
+
+                    </button>
+
+                    <div class="gallery-caption">
+
+                        <p class="event-number">PRIVATE EVENTS</p>
+
+                        <h3>Personal Gatherings</h3>
+
+                    </div>
+
+                </article>
+
+
+                <article class="gallery-item" data-category="private">
+
+                    <button type="button"
+                            class="gallery-thumb"
+                            data-image="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=1600"
+                            data-alt="Private celebration">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=900"
+                            alt="Private celebration"
+                            loading="lazy"
+                        >
+
+                    </button>
+
+                    <div class="gallery-caption">
+
+                        <p class="event-number">PRIVATE EVENTS</p>
+
+                        <h3>Memorable Moments</h3>
+
+                    </div>
+
+                </article>
+
+
+                <article class="gallery-item" data-category="private">
+
+                    <button type="button"
+                            class="gallery-thumb"
+                            data-image="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=1600"
+                            data-alt="Private dining and celebration">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=900"
+                            alt="Private dining and celebration"
+                            loading="lazy"
+                        >
+
+                    </button>
+
+                    <div class="gallery-caption">
+
+                        <p class="event-number">PRIVATE EVENTS</p>
+
+                        <h3>Dining Experiences</h3>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p class="gallery-empty-message"
+               id="gallery-empty"
+               hidden>
+                No photographs found in this category.
+            </p>
+
+        </section>
+
+
+        <!-- GALLERY CTA -->
+
+        <section class="gallery-cta">
+
+            <p class="eyebrow">INSPIRED BY WHAT YOU SEE?</p>
+
+            <h2>Your Event Could Be <span>Next.</span></h2>
+
+            <p>
+                Let's turn your ideas into an experience
+                worth remembering.
+            </p>
+
+            <a href="booking.html"
+               class="button button-light">
+                Start Planning Your Event ↗
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- IMAGE LIGHTBOX -->
+
+    <div class="image-lightbox"
+         id="image-lightbox"
+         hidden>
+
+        <button class="lightbox-close"
+                id="lightbox-close"
+                aria-label="Close image">
+            &times;
+        </button>
+
+        <img id="lightbox-image" src="" alt="">
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <p>
+            © <span id="current-year"></span> OASIS.
+            Make Every Moment Count.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
